@@ -1,0 +1,45 @@
+/* Estilo básico para a seção de depoimentos */
+.depoimentos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 10%;
+}
+
+/* Estilo do card de depoimento */
+.depoimento {
+    width: 80%;
+    max-width: 600px;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Estilo para o bloco de citação */
+.depoimento blockquote {
+    font-style: italic;
+    color: #333;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 4px solid #3498db; /* Linha visual à esquerda */
+}
+
+/* Estilo para o nome do autor */
+.depoimento .autor {
+    font-weight: bold;
+    text-align: right;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+/* Estilo para as estrelas de avaliação */
+.depoimento .avaliacao {
+    font-size: 1.5em;
+    color: gold;
+    display: block;
+    margin-top: 10px;
+}
